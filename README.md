@@ -37,8 +37,6 @@ Dayflow HRMS solves these challenges by offering:
 
 <img width="1873" height="986" alt="Screenshot 2026-01-03 164630" src="https://github.com/user-attachments/assets/91e00a92-3e2d-4f3c-8e36-c7674bdd34d0" />
 
-<img width="1880" height="981" alt="Screenshot 2026-01-03 164922" src="https://github.com/user-attachments/assets/0944a8ce-3014-4a91-9d3f-4ed4db038569" />
-
 <img width="1878" height="990" alt="Screenshot 2026-01-03 165211" src="https://github.com/user-attachments/assets/855615ad-1c51-477b-9851-cd6a9cb0a6b2" />
 
 
